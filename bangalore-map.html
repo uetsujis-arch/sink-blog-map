@@ -477,7 +477,7 @@
     { category:'food', name:"The Bier Library", lat:12.9391229, lng:77.6262498,
       note:"コラマンガラの人気ブリュワリーで開放的な夜を。", articleUrl:"https://ourplannedjourney.com/%e3%80%90%e3%83%90%e3%83%b3%e3%82%ac%e3%83%ad%e3%83%bc%e3%83%ab%e3%80%91the-bier-library%ef%bd%9c%e3%82%b3%e3%83%a9%e3%83%9e%e3%83%b3%e3%82%ac%e3%83%a9%e3%81%ae%e4%ba%ba%e6%b0%97%e3%83%96%e3%83%aa/" },
     { category:'travel', name:"ブルックリン橋", lat:40.7062175, lng:-73.9970208,
-      note:"徒歩で渡ってみた!所要時間や混雑・持ち物の注意点。11/30公開予定。", articleUrl:null },
+      note:"徒歩で渡ってみた!所要時間や混雑・持ち物の注意点。", articleUrl:"https://ourplannedjourney.com/%e3%80%90%e3%83%8b%e3%83%a5%e3%83%bc%e3%83%a8%e3%83%bc%e3%82%af%e3%80%91%e3%83%96%e3%83%ab%e3%83%83%e3%82%af%e3%83%aa%e3%83%b3%e6%a9%8b%e3%82%92%e5%be%92%e6%ad%a9%e3%81%a7%e6%b8%a1%e3%81%a3%e3%81%a6/" },
     { category:'food', name:"Katz's Delicatessen", lat:40.7223431, lng:-73.9873530,
       note:"ロウアーイーストサイドの元祖パストラミサンド。12/3公開予定。", articleUrl:null },
     { category:'travel', name:"タイムズスクエア", lat:40.7570095, lng:-73.9859724,
@@ -549,9 +549,9 @@
     { category:'food', name:"ドメーヌ・スーラ(バンガロール郊外)", lat:12.6127813, lng:77.1549715,
       note:"入場料はクーポン制、試飲ツアーの実際。2027/2/23公開予定。", articleUrl:null },
     { category:'travel', name:"レッドフォート(デリー)", lat:28.6561592, lng:77.2410203,
-      note:"メトロとオートリキシャで行く、ムガル帝国の世界遺産。12/1公開予定。", articleUrl:null },
+      note:"メトロとオートリキシャで行く、ムガル帝国の世界遺産。", articleUrl:"https://ourplannedjourney.com/%e3%80%90%e3%83%87%e3%83%aa%e3%83%bc%e8%a6%b3%e5%85%89%e3%80%91%e3%83%a1%e3%83%88%e3%83%ad%e3%81%a8%e3%82%aa%e3%83%bc%e3%83%88%e3%83%aa%e3%82%ad%e3%82%b7%e3%83%a3%e3%81%a7%e8%a1%8c%e3%81%8f%e3%83%ac/" },
     { category:'travel', name:"インド門(デリー)", lat:28.6129167, lng:77.2295000,
-      note:"デリー市内観光の定番スポット。メトロ&オートリキシャで巡る。12/1公開予定。", articleUrl:null },
+      note:"デリー市内観光の定番スポット。メトロ&オートリキシャで巡る。", articleUrl:"https://ourplannedjourney.com/%e3%80%90%e3%83%87%e3%83%aa%e3%83%bc%e8%a6%b3%e5%85%89%e3%80%91%e3%83%a1%e3%83%88%e3%83%ad%e3%81%a8%e3%82%aa%e3%83%bc%e3%83%88%e3%83%aa%e3%82%ad%e3%82%b7%e3%83%a3%e3%81%a7%e8%a1%8c%e3%81%8f%e3%83%ac/" },
     { category:'hotel', name:"Conrad Bengaluru", lat:12.9753396, lng:77.6207075,
       note:"記念日サプライズのステイケーション体験レポート。12/30公開予定。", articleUrl:null },
     { category:'hotel', name:"Hilton Okinawa Sesoko Resort", lat:26.6499028, lng:127.8586700,
@@ -910,6 +910,7 @@
 
   // 「プロモーション」または「アフィリエイト」の表記がある記事(WordPress REST APIの本文で判定。Updateのたびに更新する)
   const affiliateArticles = new Set([
+    "https://ourplannedjourney.com/%e3%80%90%e3%83%87%e3%83%aa%e3%83%bc%e8%a6%b3%e5%85%89%e3%80%91%e3%83%a1%e3%83%88%e3%83%ad%e3%81%a8%e3%82%aa%e3%83%bc%e3%83%88%e3%83%aa%e3%82%ad%e3%82%b7%e3%83%a3%e3%81%a7%e8%a1%8c%e3%81%8f%e3%83%ac/",
     "https://ourplannedjourney.com/%e3%80%90%e3%83%90%e3%83%ac%e3%83%b3%e3%82%b7%e3%82%a2%e3%80%91%e3%83%91%e3%82%a8%e3%83%aa%e3%82%a2%e7%99%ba%e7%a5%a5%e3%81%ae%e5%9c%b0%e3%81%a7%e4%bc%9d%e7%b5%b1%e6%b4%be%e3%81%a8%e6%b5%b7%e9%ae%ae/",
     "https://ourplannedjourney.com/%e3%80%90%e6%b1%9f%e5%8d%97%e3%83%bb%e4%b8%89%e6%88%90%e3%80%91coex%e7%9b%ae%e3%81%ae%e5%89%8d%e3%81%ae%e3%83%9b%e3%83%86%e3%83%ab%e3%82%92%e6%8b%a0%e7%82%b9%e3%81%ab%e5%b7%a1%e3%81%a3%e3%81%9f/",
     "https://ourplannedjourney.com/%e3%80%90%e3%82%a2%e3%83%b4%e3%82%a3%e3%83%8b%e3%83%a7%e3%83%b3%e3%80%91%e5%9f%8e%e5%a3%81%e3%81%ab%e5%9b%b2%e3%81%be%e3%82%8c%e3%81%9f%e8%a1%97%e6%ad%a9%e3%81%8d%e3%81%a8%e3%82%a2%e3%83%ab%e3%83%ab/",
